@@ -4,7 +4,7 @@ from kivy.uix.boxlayout import BoxLayout
 from kivy.uix.label import Label
 from kivy.uix.button import Button
 
-MANIFEST_URL = "https://auth.worldhosts.fun/server/12a123e5/files/manifest.json"
+MANIFEST_URL = "https://raw.githubusercontent.com/white463/varrp-launcher/main/manifest.json"
 GAME_PACKAGE = "ru.criminalrussia.mobile"  # замени на пакет твоей игры, когда узнаешь
 
 class LauncherApp(App):
