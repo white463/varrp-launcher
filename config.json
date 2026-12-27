@@ -1,0 +1,12 @@
+{
+  "server_ip": "185.97.255.42",
+  "server_port": 7785,
+  "game_ip": "185.97.255.42",
+  "game_port": 7777,
+  "game_dir": "game",
+  "background": "bg.jpg",
+  "launch_win": "gta_sa.exe -c -h {game_ip} -p {game_port} -n {nick}",
+  "launch_android": "am start -a android.intent.action.VIEW -d {scheme}://{game_ip}:{game_port}",
+  "android_scheme": "samp",
+  "android_package": ""
+}

@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "files": {
+    "samp.cfg": 512,
+    "mods/example.ifp": 1048576
+  }
+}
