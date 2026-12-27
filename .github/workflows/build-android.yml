@@ -10,14 +10,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.10'
-      - name: Force Java 11
-        run: |
-          echo "JAVA_HOME=/usr/lib/jvm/temurin-11-jdk-amd64" >> $GITHUB_ENV
-          echo "$JAVA_HOME/bin" >> $GITHUB_PATH
       - name: Install dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y build-essential ccache git zip unzip openjdk-11-jdk autoconf libtool pkg-config zlib1g-dev libncurses-dev cmake libffi-dev libssl-dev
+          sudo apt-get install -y build-essential ccache git zip unzip autoconf libtool zlib1g-dev libncurses-dev cmake libffi-dev libssl-dev
           pip install buildozer==1.5.0 cython==0.29.33
       - name: Build APK
         run: yes | buildozer android debug
