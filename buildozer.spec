@@ -15,3 +15,4 @@ fullscreen = False
 log_level = 2
 warn_on_root = 1
 android.accept_sdk_license = True
+android.permissions = INTERNET
